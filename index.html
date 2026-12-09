@@ -1,236 +1,259 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Romytha | Creative Developer & Designer</title>
-  <link rel="stylesheet" href="style.css" />
-  <!-- Font Awesome للأيقونات -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Romytha Mohammed | Web Application Developer</title>
+  <meta name="description" content="Romytha Mohammed is a Web Application Developer and Computer Science graduate based in Jeddah, Saudi Arabia, open to remote roles. Selected web projects, experience and contact details.">
+  <meta name="author" content="Romytha Mohammed">
+  <meta name="theme-color" content="#0f1317">
+  <meta name="color-scheme" content="dark">
+
+  <!-- Social sharing. Add og:url and an absolute og:image once the final site address is known (see README). -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Romytha Mohammed | Web Application Developer">
+  <meta property="og:description" content="Web Application Developer and Computer Science graduate in Jeddah, open to remote roles.">
+  <meta property="og:locale" content="en">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Romytha Mohammed",
+    "jobTitle": "Web Application Developer",
+    "email": "mailto:Romytha1m@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Jeddah", "addressCountry": "SA" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Arab Open University" },
+    "sameAs": [
+      "https://www.linkedin.com/in/romytha-mohammed-3291292aa",
+      "https://github.com/romytha1"
+    ]
+  }
+  </script>
 </head>
-<body>
+<body id="top">
 
-<!-- Navigation -->
-  <nav class="navbar">
-    <div class="logo">Romytha<span>.</span></div>
-    <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#design">Designs</a></li>
-      <li><a href="#contact" class="btn-nav">Contact</a></li>
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="wordmark" href="#top">Romytha</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#work">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <!-- Remove hidden only after adding the verified ATS PDF. -->
+    <a class="cv-link" href="assets/Romytha-Mohammed-CV.pdf" download hidden>CV (PDF)</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero wrap" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <div class="hero-kicker rise" style="--i:0">Computer Science Graduate</div>
+      <div class="status rise" style="--i:0">
+        <span class="place"><svg aria-hidden="true"><use href="#i-pin"/></svg>Jeddah, Saudi Arabia</span>
+        <span class="open"><i aria-hidden="true"></i>Open to remote roles</span>
+      </div>
+      <h1 id="hero-title" class="rise" style="--i:1"><span>Romytha</span> <span>Mohammed</span></h1>
+      <p class="role rise" style="--i:2">Web Application Developer</p>
+      <p class="intro rise" style="--i:3">Web Development · UI/UX Design · Generative AI</p>
+      <div class="actions rise" style="--i:4">
+        <a class="btn btn-primary" href="#work">View projects</a>
+        <a class="btn btn-secondary" href="#contact">Contact me</a>
+      </div>
+    </div>
+
+</section>
+
+<!-- Work -->
+  <section class="section wrap" id="work" aria-labelledby="work-title">
+    <h2 id="work-title" class="section-title">Selected Projects</h2>
+
+    <div class="group">
+      <div class="group-head">
+        <h3>Web &amp; Applications</h3>
+      </div>
+      <ul class="grid grid-dev">
+        <li>
+          <a class="project" href="https://smartatscv.com/" target="_blank" rel="noopener noreferrer">
+            <span class="cover"><img src="assets/images/ats.webp" width="1600" height="1000" loading="lazy" alt="Smart ATS CV interface preview"></span>
+            <span class="meta">
+              <span class="name">Smart ATS CV</span>
+              <span class="desc">Bilingual resume builder · Web Application Development</span>
+            </span>
+            <span class="sr-only">(opens in a new tab)</span>
+          </a>
+        </li>
+        <li>
+          <a class="project" href="https://four-axis.com/" target="_blank" rel="noopener noreferrer">
+            <span class="cover"><img src="assets/images/fouraxis.webp" width="1600" height="1000" loading="lazy" alt="Four Axis website preview"></span>
+            <span class="meta">
+              <span class="name">Four Axis</span>
+              <span class="desc">Corporate website · UI/UX Design</span>
+            </span>
+            <span class="sr-only">(opens in a new tab)</span>
+          </a>
+        </li>
+        <li>
+          <a class="project" href="https://romytha1.github.io/interior-project/" target="_blank" rel="noopener noreferrer">
+            <span class="cover"><img src="assets/images/interior.webp" width="1600" height="1000" loading="lazy" alt="MAB interior design website preview"></span>
+            <span class="meta">
+              <span class="name">MAB</span>
+              <span class="desc">Interior design website · Web Design &amp; Development</span>
+            </span>
+            <span class="sr-only">(opens in a new tab)</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="group group-minor">
+      <div class="group-head">
+        <h3>AI Photography &amp; Film</h3>
+      </div>
+      <ul class="grid grid-creative">
+        <li>
+          <button class="project" type="button" data-film="assets/video/note-film.mp4" data-poster="assets/images/note.webp" data-title="NOTE TUFFI">
+            <span class="cover" style="--focus:62%">
+              <img src="assets/images/note.webp" width="941" height="1672" loading="lazy" alt="NOTE TUFFI perfume bottle with two silhouettes cast on a concrete wall">
+              <span class="play" aria-hidden="true"><svg><use href="#i-play"/></svg></span>
+            </span>
+            <span class="meta">
+              <span class="name">NOTE TUFFI</span>
+              <span class="desc">Independent campaign, AI photography and film</span>
+              <span class="length">Film · 0:11</span>
+            </span>
+          </button>
+        </li>
+        <li>
+          <button class="project" type="button" data-film="assets/video/miima-film.mp4" data-poster="assets/images/miima.webp" data-title="MIIMA BAKERY">
+            <span class="cover" style="--focus:60%">
+              <img src="assets/images/miima.webp" width="941" height="1672" loading="lazy" alt="MIIMA BAKERY marble cake slices with coffee being poured from a brass dallah">
+              <span class="play" aria-hidden="true"><svg><use href="#i-play"/></svg></span>
+            </span>
+            <span class="meta">
+              <span class="name">MIIMA BAKERY</span>
+              <span class="desc">AI product photography and film</span>
+              <span class="length">Film · 0:18</span>
+            </span>
+          </button>
+        </li>
+        <li>
+          <button class="project" type="button" data-film="assets/video/memora-film.mp4" data-poster="assets/images/memora.webp" data-title="MEMORA">
+            <span class="cover" style="--focus:45%">
+              <img src="assets/images/memora.webp" width="720" height="1280" loading="lazy" alt="MEMORA pregnancy journal open to a Month One page with an ultrasound photo">
+              <span class="play" aria-hidden="true"><svg><use href="#i-play"/></svg></span>
+            </span>
+            <span class="meta">
+              <span class="name">MEMORA</span>
+              <span class="desc">Creative film</span>
+              <span class="length">Film · 0:13</span>
+            </span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="section wrap profile-section" id="experience" aria-labelledby="experience-title">
+    <h2 id="experience-title" class="section-title">Experience</h2>
+
+    <ul class="rows">
+      <li>
+        <div class="who"><strong>RUMMANA STUDIO</strong><span>Web Developer &amp; Digital Designer</span></div>
+        <p>Web development, brand identity, generative AI and creative production.</p>
+        <!-- Dates not supplied: confirm before adding a <time> element. -->
+        <span class="when"></span>
+      </li>
+      <li>
+        <div class="who"><strong>Maarif Al-Ilm International Schools</strong><span>Computer &amp; ICT Teacher</span></div>
+        <p>ICT education for Grades 1–6, programming fundamentals and digital literacy.</p>
+        <time class="when" datetime="2025-08">Aug 2025 – Present</time>
+      </li>
+      <li>
+        <div class="who"><strong>Jeddah Municipality</strong><span>Application Development Intern</span></div>
+        <p>Application concepts for municipal employees, UI prototyping and HTML/CSS front-end development.</p>
+        <time class="when" datetime="2024">2024</time>
+      </li>
+      <li>
+        <div class="who"><strong>Four Axis Company</strong><span>Website &amp; Digital Marketing</span></div>
+        <p>Website management, social media content, advertising campaigns and video production.</p>
+        <time class="when" datetime="2022">2022–2023</time>
+      </li>
     </ul>
-  </nav>
 
-  <!-- Hero Section -->
-  <header class="hero">
-    <p class="subtitle">Hello, I'm</p>
-    <h1>Romytha Mohammed</h1>
-    <h2>Front-End Developer & Creative Designer</h2>
-    <p class="description">
-      IT Graduate passionate about crafting responsive web experiences, modern visual identities, and engaging digital content.
-    </p>
-    <div class="hero-actions">
-      <a href="#projects" class="btn primary">View My Work</a>
-      <a href="https://github.com/romytha1" target="_blank" class="btn secondary">GitHub</a>
-    </div>
-  </header>
+    </section>
 
-  <!-- Skills Section -->
-  <section id="skills" class="section">
-    <h3 class="section-title">Skills & Expertise</h3>
-    <div class="skills-grid">
-      <div class="skill-card">
-        <i class="fa-solid fa-code"></i>
-        <h4>Front-End Web</h4>
-        <p>HTML5, CSS3, Responsive Design, Web Performance</p>
+  <section class="section wrap profile-section" id="skills" aria-labelledby="skills-title">
+    <h2 class="section-title" id="skills-title">Skills &amp; Expertise</h2>
+    <ul class="rows skill-rows">
+      <li><div class="who"><strong>Web &amp; Application Development</strong></div><p>Web Development · Web Application Development · Front-End Development · Responsive Web Design</p></li>
+      <li><div class="who"><strong>Artificial Intelligence</strong></div><p>Generative AI · Prompt Engineering · AI Image &amp; Video Generation</p></li>
+      <li><div class="who"><strong>Design &amp; Creative Production</strong></div><p>Graphic Design · UI/UX Design · Brand Identity · Art Direction · Motion Design · Digital Content Creation</p></li>
+      <li><div class="who"><strong>Technologies &amp; Tools</strong></div><p>HTML · CSS · JavaScript · SQL · Adobe Photoshop · Adobe Illustrator · Adobe Premiere Pro · Microsoft Office · Remotion · Midjourney · Recraft · Google Flow · Kling AI</p></li>
+    </ul>
+    </section>
+
+  <section class="section wrap profile-section" id="education" aria-labelledby="education-title">
+    <h2 class="section-title" id="education-title">Education</h2>
+    <ul class="rows rows-single">
+      <li>
+        <div class="who"><strong>B.Sc. Computer Science</strong><span>Arab Open University, Jeddah</span></div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <section class="section wrap" id="contact" aria-labelledby="contact-title">
+    <div class="contact">
+      <div>
+        <h2 id="contact-title" class="section-title">Contact</h2>
+        <p class="contact-note">Open to remote roles.</p>
       </div>
-      <div class="skill-card">
-        <i class="fa-solid fa-pen-nib"></i>
-        <h4>UI/UX & Design</h4>
-        <p>Visual Identity, Social Media Graphics, Wireframing, Adobe XD</p>
-      </div>
-      <div class="skill-card">
-        <i class="fa-solid fa-bullhorn"></i>
-        <h4>Content & Admin</h4>
-        <p>Content Creation, Website Management, IT Technical Support</p>
-      </div>
+      <ul class="contact-list">
+        <li><a href="mailto:Romytha1m@gmail.com"><span>Email</span><span>Romytha1m@gmail.com</span></a></li>
+        <li><a href="https://www.linkedin.com/in/romytha-mohammed-3291292aa" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><span>romytha-mohammed</span><span class="sr-only">(opens in a new tab)</span></a></li>
+        <li><a href="https://github.com/romytha1" target="_blank" rel="noopener noreferrer"><span>GitHub</span><span>romytha1</span><span class="sr-only">(opens in a new tab)</span></a></li>
+        <li><a href="https://wa.me/966536370082" target="_blank" rel="noopener noreferrer"><span>WhatsApp</span><span>Send a message</span><span class="sr-only">(opens in a new tab)</span></a></li>
+      </ul>
     </div>
   </section>
 
-  <!-- Projects Section -->
-  <section id="projects" class="section">
-    <h3 class="section-title">Featured Projects</h3>
-    <div class="projects-grid">
-      <div class="project-card">
-  <div class="project-content">
-    <h3 class="project-title">Smart ATS Resume Builder</h3>
-    
-    <p class="project-description">
-      An interactive web tool designed to build and evaluate resumes for ATS compliance, offering instant keyword matching, formatting checks, and actionable optimization tips.
-    </p>
-    
-    <div class="project-tags">
-      <span class="tag">HTML5</span>
-      <span class="tag">CSS3</span>
-      <span class="tag">JavaScript</span>
-      <span class="tag">ATS Logic</span>
-    </div>
-    
-    <div class="project-links">
-            <a href="https://romytha1.github.io/school-website/" target="_blank" class="link-btn">
-              <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
-            </a>
-          </div>
-        </div>
-      </div>
-      <!-- Project 1: School Website -->
-      <div class="project-card">
-        <div class="project-info">
-          <h4>Maarif Al-Ilm International Schools</h4>
-          <p>A fully responsive educational website featuring intuitive navigation, structured admissions, and tailored styling.</p>
-          <div class="tags">
-            <span>HTML5</span>
-            <span>CSS3</span>
-            <span>UI/UX</span>
-            <span>Front-End</span>
-          </div>
-          <div class="project-links">
-            <a href="https://romytha1.github.io/school-website/" target="_blank" class="link-btn">
-              <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
-            </a>
-          </div>
-        </div>
-      </div>
+</main>
 
-      <!-- Project 2: Interior Project (Client Work) -->
-      <div class="project-card">
-        <div class="project-info">
-          <h4>Interior Design Studio (Client Project)</h4>
-          <p>A bespoke website designed and built for an interior design and decoration business, showcasing high-end projects, visual spaces, and service offerings.</p>
-          <div class="tags">
-            <span>Client Work</span>
-            <span>HTML5</span>
-            <span>CSS3</span>
-            <span>Web Design</span>
-            <span>Responsive Layout</span>
-          </div>
-          <div class="project-links">
-            <a href="https://romytha1.github.io/interior-project/" target="_blank" class="link-btn">
-              <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
-            </a>
-          </div>
-        </div>
-      </div>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Romytha Mohammed</span>
+    <span>© 2026</span>
+  </div>
+</footer>
 
-      <!-- Project 3: Four Axis UI/UX -->
-      <div class="project-card">
-        <div class="project-info">
-          <h4>Four Axis — UI/UX Design</h4>
-          <p>Complete user interface and experience design crafted in Adobe XD, translated into a modern live corporate website.</p>
-          <div class="tags">
-            <span>UI/UX Design</span>
-            <span>Adobe XD</span>
-            <span>Wireframing</span>
-            <span>Visual Design</span>
-          </div>
-          <div class="project-links">
-            <a href="https://four-axis.com/" target="_blank" class="link-btn">
-              <i class="fa-solid fa-arrow-up-right-from-square"></i> Visit Website
-            </a>
-          </div>
-        </div>
-      </div>
+<dialog id="film" aria-labelledby="film-title">
+  <div class="film-head">
+    <h2 id="film-title"></h2>
+    <button type="button" class="film-close">Close</button>
+  </div>
+  <video controls playsinline preload="none"></video>
+  <p class="film-error" hidden>This video could not be loaded. Please try again later.</p>
+</dialog>
 
-      <!-- Project 4: Personal Portfolio -->
-      <div class="project-card">
-        <div class="project-info">
-          <h4>Personal Developer Portfolio</h4>
-          <p>A minimalist, high-performance developer portfolio built with clean semantic code and a modern dark theme.</p>
-          <div class="tags">
-            <span>HTML5</span>
-            <span>CSS3</span>
-            <span>Responsive Design</span>
-          </div>
-          <div class="project-links">
-            <a href="#" class="link-btn">
-              <i class="fa-solid fa-code"></i> Current Site
-            </a>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <section id="design" class="section">
-<!-- Visual Identity & Design Showcase -->
-  <section id="design" class="section">
-    <h3 class="section-title">Visual Identity & Creative Showcase</h3>
-    <div class="gallery-grid">
-
-      <!-- Item 1: Eid Sign -->
-      <div class="gallery-item">
-        <img src="images/eid.jpg" alt="Eid Arch Welcome Sign" />
-        <div class="gallery-overlay">
-          <h4>Event Welcome Sign</h4>
-          <span>Event Branding & Print</span>
-        </div>
-      </div>
-
-      <!-- Item 2: Dawera -->
-      <div class="gallery-item">
-        <img src="images/dawera.jpg" alt="Dawera Visual Identity" />
-        <div class="gallery-overlay">
-          <h4>Brand Identity & Assets</h4>
-          <span>Visual Identity & Logo</span>
-        </div>
-      </div>
-
-      <!-- Item 3: Social Media 1 -->
-      <div class="gallery-item">
-        <img src="images/social.jpg" alt="Social Media Pricing Card" />
-        <div class="gallery-overlay">
-          <h4>Service Menu Design</h4>
-          <span>Social Media & Layout</span>
-        </div>
-      </div>
-
-      <!-- Item 4: Social Media 2 -->
-      <div class="gallery-item">
-        <img src="images/social1.jpg" alt="National Day Campaign" />
-        <div class="gallery-overlay">
-          <h4>Promotional Campaign</h4>
-          <span>Ad Design & Creatives</span>
-        </div>
-      </div>
-
-    </div>
-  </section>
-  <!-- Contact & Footer -->
- <!-- Contact & Footer -->
-  <footer id="contact" class="footer">
-    <h3>Let's Build Something Together</h3>
-    <p>Available for freelance projects, branding, and web development opportunities.</p>
-    
-    <div class="social-links">
-      <!-- رابط الواتساب (عدّلي الرقم فقط) -->
-      <a href="https://wa.me/966536370082" target="_blank" title="Chat on WhatsApp" class="whatsapp-btn">
-        <i class="fa-brands fa-whatsapp"></i>
-      </a>
-
-      <!-- رابط لينكد إن المباشر -->
-      <a href="https://www.linkedin.com/in/romytha-mohammed-3291292aa" target="_blank" title="LinkedIn Profile">
-        <i class="fa-brands fa-linkedin"></i>
-      </a>
-
-      <!-- رابط جيت هب -->
-      <a href="https://github.com/romytha1" target="_blank" title="GitHub Profile">
-        <i class="fa-brands fa-github"></i>
-      </a>
-    </div>
-
-    <p class="copyright">© 2026 Romytha Mohammed. All rights reserved.</p>
-  </footer>
 </body>
 </html>
